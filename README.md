@@ -4,8 +4,8 @@
 
 <a href="">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=1400&color=00FFC3&center=true&vCenter=true&width=700&height=70&lines=Hi%2C+I%27m+Linus;Information+Systems+Student;Web+Developer;UI%2FUX+Designer;Systems+Thinker">
-    <img alt="Hi, I'm Linus: Information Systems student, web developer, UI/UX designer, systems thinker" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=1400&color=00997A&center=true&vCenter=true&width=700&height=70&lines=Hi%2C+I%27m+Linus;Information+Systems+Student;Web+Developer;UI%2FUX+Designer;Systems+Thinker">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=1400&color=00FFC3&center=true&vCenter=true&width=700&height=70&lines=Hi%2C+I%27m+;Information+Systems+Student;Web+Developer;UI%2FUX+Designer;Systems+Thinker">
+    <img alt="Hi, I'm Enil: Information Systems student, web developer, UI/UX designer, systems thinker" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=1400&color=00997A&center=true&vCenter=true&width=700&height=70&lines=Hi%2C+I%27m+;Information+Systems+Student;Web+Developer;UI%2FUX+Designer;Systems+Thinker">
   </picture>
 </a>
 
@@ -14,7 +14,7 @@ I build efficient, scalable digital solutions, from Java MVC systems and Node.js
 
 <a href="https://"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge"></a>
 <a href="https://"><img alt="Blog" src="https://img.shields.io/badge/Blog-6D28D9?style=for-the-badge"></a>
-<a href="https://www.linkedin.com/in/linus-tabanao-289885304/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+<a href="https:///"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
 <img alt="Open to opportunities" src="https://img.shields.io/badge/Open_to-opportunities-15803D?style=for-the-badge">
 
 </div>
@@ -85,7 +85,7 @@ More case studies live on my [portfolio](): a Java convenience store system in M
 ## Latest from the blog
 
 <!-- BLOG-POSTS:START -->
-_Nothing published yet. Visit the [blog](https://e-portfolio.linustabanao.workers.dev/blog) soon._
+_Nothing published yet. Visit the [blog]() soon._
 <!-- BLOG-POSTS:END -->
 
 <div align="center">
