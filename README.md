@@ -2,7 +2,7 @@
 
 <img alt="Hand-drawn pen-and-ink landscape of mountains and pine trees on cobalt blue" src="assets/banner.png" width="100%">
 
-<a href="https://e-portfolio.linustabanao.workers.dev">
+<a href="">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=1400&color=00FFC3&center=true&vCenter=true&width=700&height=70&lines=Hi%2C+I%27m+Linus;Information+Systems+Student;Web+Developer;UI%2FUX+Designer;Systems+Thinker">
     <img alt="Hi, I'm Linus: Information Systems student, web developer, UI/UX designer, systems thinker" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=1400&color=00997A&center=true&vCenter=true&width=700&height=70&lines=Hi%2C+I%27m+Linus;Information+Systems+Student;Web+Developer;UI%2FUX+Designer;Systems+Thinker">
@@ -12,8 +12,8 @@
 **Systems-oriented developer bridging technical depth with user-centered design.**<br>
 I build efficient, scalable digital solutions, from Java MVC systems and Node.js back offices to Figma prototypes.
 
-<a href="https://e-portfolio.linustabanao.workers.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge"></a>
-<a href="https://e-portfolio.linustabanao.workers.dev/blog"><img alt="Blog" src="https://img.shields.io/badge/Blog-6D28D9?style=for-the-badge"></a>
+<a href="https://"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge"></a>
+<a href="https://"><img alt="Blog" src="https://img.shields.io/badge/Blog-6D28D9?style=for-the-badge"></a>
 <a href="https://www.linkedin.com/in/linus-tabanao-289885304/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
 <img alt="Open to opportunities" src="https://img.shields.io/badge/Open_to-opportunities-15803D?style=for-the-badge">
 
@@ -60,7 +60,7 @@ I build efficient, scalable digital solutions, from Java MVC systems and Node.js
 | [ITISMOB-DailyAnchor](https://github.com/Eniloan4002/ITISMOB-DailyAnchor) | Android mobile app project built with Java. | Java, Android |
 | [T1AY2526-CSNETWK-MP](https://github.com/Eniloan4002/T1AY2526-CSNETWK-MP) | Computer networks machine project using Python sockets. | Python |
 
-More case studies live on my [portfolio](https://e-portfolio.linustabanao.workers.dev): a Java convenience store system in MVC, a DLSU enrollment system redesign in Figma, and two research papers on business intelligence and systems thinking.
+More case studies live on my [portfolio](): a Java convenience store system in MVC, a DLSU enrollment system redesign in Figma, and two research papers on business intelligence and systems thinking.
 
 ## GitHub stats
 
