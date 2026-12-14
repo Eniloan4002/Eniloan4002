@@ -19,15 +19,6 @@ I build efficient, scalable digital solutions, from Java MVC systems and Node.js
 
 </div>
 
-## About
-
-- **Studying:** BS Information Systems at De La Salle University (expected 2028)
-- **Based in:** Makati City, Philippines
-- **Currently:** building school information systems and mobile and web apps, and digging into network programming with Python
-- **Also design:** UX research, Figma prototypes, and HCI-driven redesigns
-- **Results:** redesigned a school website and grew its daily traffic about 6× (roughly 30 to 180+ daily users)
-- **Open to:** internships, freelance projects, and full-time roles
-
 ## Tech stack
 
 **Languages**<br>
